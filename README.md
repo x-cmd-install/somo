@@ -38,7 +38,7 @@ Total: **2,733** lines of code across **21** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,629 · **Forks**: 70 · **Open issues**: 33 · **Contributors**: 17
+- **Stars**: 2,630 · **Forks**: 70 · **Open issues**: 33 · **Contributors**: 17
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **2,733** lines of code across **21** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 7 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-06 | 0 | 10 | 0 | 0 | 0 | 10 |
-| 90d | 2026-09-06 | 1 | 16 | 0 | 0 | 1 | 16 |
-| last180d | 2026-06-08 | 2 | 33 | 0 | 1 | 1 | 33 |
-| 360d | 2025-12-10 | 4 | 74 | 0 | 2 | 2 | 74 |
-| last720d | 2024-12-15 | 9 | 158 | 0 | 28 | 5 | 475 |
+| 30d | 2026-11-06 | 0 | 7 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 10 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 1 | 15 | 0 | 0 | 1 | 0 |
+| last180d | 2026-06-09 | 2 | 33 | 0 | 1 | 1 | 0 |
+| 360d | 2025-12-11 | 4 | 74 | 0 | 2 | 2 | 0 |
+| last720d | 2024-12-16 | 9 | 158 | 0 | 28 | 5 | 475 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for somo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:01:18Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:41:10Z._
