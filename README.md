@@ -48,18 +48,28 @@ Total: **2,733** lines of code across **21** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 7 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 10 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 1 | 15 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-09 | 2 | 33 | 0 | 1 | 1 | 0 |
-| 360d | 2025-12-11 | 4 | 74 | 0 | 2 | 2 | 0 |
-| last720d | 2024-12-16 | 9 | 158 | 0 | 28 | 5 | 475 |
+| 30d | 2026-11-07 | 0 | 7 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-08 | 0 | 10 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-08 | 1 | 15 | 0 | 0 | 1 | 14 |
+| last180d | 2026-06-10 | 2 | 33 | 0 | 1 | 1 | 32 |
+| 360d | 2025-12-12 | 4 | 74 | 0 | 1 | 2 | 73 |
+| last720d | 2024-12-17 | 9 | 158 | 0 | 28 | 5 | 475 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [somo-1.4.0-11-21aeabb8b2e02a7b76fda81e9dd72f88083835f8.deb](https://github.com/theopfr/somo/releases/download/v1.4.0/somo-1.4.0-11-21aeabb8b2e02a7b76fda81e9dd72f88083835f8.deb) | 785.2 KiB | `other` |
+
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/somo). **5** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.4.0` | ✅ latest |
+| Nix unstable | `1.4.0` | ✅ latest |
+| Void | `1.4.0` | ✅ latest |
 
 ## Improve this data
 
@@ -70,4 +80,4 @@ Install metadata for somo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:41:10Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:34:52Z._
