@@ -32,7 +32,7 @@ Total: **2,733** lines of code across **21** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.4.0` (2026-09-12)
+- **Latest**: `v1.4.1` (2026-12-29)
 - **Last commit**: 2026-12-23
 - **Assets in release**: 1
 
@@ -42,24 +42,24 @@ Total: **2,733** lines of code across **21** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 162 · **Open PRs**: 1 · **Closed issues**: 28 · **Open issues**: 5 · **Commits**: 515
+- **Releases**: 11 · **Merged PRs**: 162 · **Open PRs**: 1 · **Closed issues**: 28 · **Open issues**: 5 · **Commits**: 515
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 4 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 10 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 13 | 1 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 2 | 33 | 1 | 1 | 1 | 0 |
-| 360d | 2026-01-03 | 4 | 73 | 1 | 1 | 2 | 0 |
-| last720d | 2025-01-08 | 9 | 161 | 1 | 28 | 5 | 481 |
+| 30d | 2026-11-30 | 1 | 3 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-31 | 1 | 10 | 1 | 0 | 0 | 10 |
+| 90d | 2026-10-01 | 1 | 13 | 1 | 0 | 0 | 13 |
+| last180d | 2026-07-03 | 3 | 33 | 1 | 1 | 1 | 32 |
+| 360d | 2026-01-04 | 5 | 73 | 1 | 1 | 2 | 69 |
+| last720d | 2025-01-09 | 10 | 161 | 1 | 28 | 5 | 481 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [somo-1.4.0-11-21aeabb8b2e02a7b76fda81e9dd72f88083835f8.deb](https://github.com/theopfr/somo/releases/download/v1.4.0/somo-1.4.0-11-21aeabb8b2e02a7b76fda81e9dd72f88083835f8.deb) | 785.2 KiB | `other` |
+| [somo-1.4.1-12-efde4c5bffa27a714c7ddc5741e6870efa63fc0e.deb](https://github.com/theopfr/somo/releases/download/v1.4.1/somo-1.4.1-12-efde4c5bffa27a714c7ddc5741e6870efa63fc0e.deb) | 786.4 KiB | `other` |
 
 ## Improve this data
 
@@ -70,4 +70,4 @@ Install metadata for somo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:16:12Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:43:26Z._
