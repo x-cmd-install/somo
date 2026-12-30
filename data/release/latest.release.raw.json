@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/theopfr/somo/releases/387612180",
-  "assets_url": "https://api.github.com/repos/theopfr/somo/releases/387612180/assets",
-  "upload_url": "https://uploads.github.com/repos/theopfr/somo/releases/387612180/assets{?name,label}",
-  "html_url": "https://github.com/theopfr/somo/releases/tag/v1.4.0",
-  "id": 387612180,
+  "url": "https://api.github.com/repos/theopfr/somo/releases/502206102",
+  "assets_url": "https://api.github.com/repos/theopfr/somo/releases/502206102/assets",
+  "upload_url": "https://uploads.github.com/repos/theopfr/somo/releases/502206102/assets{?name,label}",
+  "html_url": "https://github.com/theopfr/somo/releases/tag/v1.4.1",
+  "id": 502206102,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOJjcUDc4XGn4U",
-  "tag_name": "v1.4.0",
-  "target_commitish": "21aeabb8b2e02a7b76fda81e9dd72f88083835f8",
-  "name": "🎉 Somo Release 1.4.0",
+  "node_id": "RE_kwDOJjcUDc4d7w6W",
+  "tag_name": "v1.4.1",
+  "target_commitish": "efde4c5bffa27a714c7ddc5741e6870efa63fc0e",
+  "name": "🎉 Somo Release 1.4.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-09-12T15:17:12Z",
-  "updated_at": "2026-09-12T15:23:13Z",
-  "published_at": "2026-09-12T15:23:12Z",
+  "created_at": "2026-12-23T17:49:06Z",
+  "updated_at": "2026-12-29T10:17:34Z",
+  "published_at": "2026-12-29T10:17:33Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/theopfr/somo/releases/assets/559475421",
-      "id": 559475421,
-      "node_id": "RA_kwDOJjcUDc4hWOrd",
-      "name": "somo-1.4.0-11-21aeabb8b2e02a7b76fda81e9dd72f88083835f8.deb",
+      "url": "https://api.github.com/repos/theopfr/somo/releases/assets/964348897",
+      "id": 964348897,
+      "node_id": "RA_kwDOJjcUDc45esvh",
+      "name": "somo-1.4.1-12-efde4c5bffa27a714c7ddc5741e6870efa63fc0e.deb",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -65,21 +65,21 @@
       },
       "content_type": "application/x-debian-package",
       "state": "uploaded",
-      "size": 804056,
-      "digest": "sha256:e6d4adcf1b54e17a387cf5b1a049ef7c91ba2188f10eb90e159934c3356b45f7",
-      "download_count": 129,
-      "created_at": "2026-09-12T15:23:13Z",
-      "updated_at": "2026-09-12T15:23:13Z",
-      "browser_download_url": "https://github.com/theopfr/somo/releases/download/v1.4.0/somo-1.4.0-11-21aeabb8b2e02a7b76fda81e9dd72f88083835f8.deb"
+      "size": 805296,
+      "digest": "sha256:ba5c3d92e1370d04f50f513a8c770b80f715d764b87e903bd0fc11c9fead46a6",
+      "download_count": 13,
+      "created_at": "2026-12-29T10:17:34Z",
+      "updated_at": "2026-12-29T10:17:34Z",
+      "browser_download_url": "https://github.com/theopfr/somo/releases/download/v1.4.1/somo-1.4.1-12-efde4c5bffa27a714c7ddc5741e6870efa63fc0e.deb"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/theopfr/somo/tarball/v1.4.0",
-  "zipball_url": "https://api.github.com/repos/theopfr/somo/zipball/v1.4.0",
-  "body": "## [1.4.0] - 12.09.2026\n- **add** connection filtering by user, by @oiahoon\n- **bump** dependencies, by @dependabot",
+  "tarball_url": "https://api.github.com/repos/theopfr/somo/tarball/v1.4.1",
+  "zipball_url": "https://api.github.com/repos/theopfr/somo/zipball/v1.4.1",
+  "body": "## [1.4.1] - 23.12.2026\n- **bump** dependencies, by @dependabot",
   "reactions": {
-    "url": "https://api.github.com/repos/theopfr/somo/releases/387612180/reactions",
-    "total_count": 2,
-    "+1": 2,
+    "url": "https://api.github.com/repos/theopfr/somo/releases/502206102/reactions",
+    "total_count": 1,
+    "+1": 1,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
@@ -88,5 +88,5 @@
     "rocket": 0,
     "eyes": 0
   },
-  "mentions_count": 2
+  "mentions_count": 1
 }
